@@ -18,7 +18,7 @@ This portfolio tracks my hands-on engineering journey through enterprise-style p
 
 ## Capabilities
 
-<img src="./assets/2027/capabilities.png" width="100%" alt="Capability tiers: professional focus; verified lab projects (none yet); ongoing projects (FortressCloud, design stage); planned learning for 2027">
+<img src="./assets/2027/capabilities.png" width="100%" alt="Capability tiers: professional focus; verified lab projects (none yet); ongoing projects (FortressCloud, design stage); planned learning for 2027, including all ten priority security tools (Wiz, Terraform, Splunk, Prowler, Promptfoo, Palo Alto Networks, Nessus, Tenable Vulnerability Management, ServiceNow, Jira), AWS and Azure security services, and the AI ecosystem (Amazon Bedrock, Microsoft Foundry, Claude and OpenAI APIs, PyRIT, LangChain, LangGraph, open-weight models)">
 
 | Status | Meaning |
 |---|---|
@@ -29,9 +29,26 @@ This portfolio tracks my hands-on engineering journey through enterprise-style p
 
 ## Technology stack
 
-Technologies across my work and my 2027 program. Status for each is shown in the capability tiers above; listing a technology here is not a claim of proficiency.
+Technologies across my work and my 2027 program, grouped by category. Status for each is shown in the capability tiers above; listing a technology here is not a claim of proficiency. Technologies marked **PLANNED 2027** were added to my program in December 2026 and stay labelled until practical proficiency is verified with published evidence.
 
-<img src="./assets/2027/stack.png" width="100%" alt="Technology stack: AWS, Microsoft Azure, Wiz, Terraform, Splunk, Prowler, Promptfoo, Palo Alto Networks, Python, Linux, Bash, Git, GitHub Actions, Docker, Kubernetes">
+<img src="./assets/2027/stack-categories.png" width="100%" alt="Technology stack by category. Cloud infrastructure: AWS, Microsoft Azure, Terraform. Cloud security and vulnerability management: Wiz, Nessus (planned 2027), Tenable (planned 2027), Prowler, Palo Alto Networks. Security operations and incident response: Splunk, Amazon GuardDuty, Amazon Inspector, Microsoft Sentinel, Microsoft Defender for Cloud (all four planned 2027). AI and agentic security: Amazon Bedrock, Anthropic Claude, OpenAI, Microsoft Foundry, MCP, PyRIT (all planned 2027), Promptfoo. Enterprise security workflows: ServiceNow, Jira (planned 2027). Engineering and automation: Python, Linux, Bash, PowerShell (planned 2027), Git, GitHub Actions, Docker, Kubernetes, LangChain and LangGraph (planned 2027).">
+
+<details>
+<summary>Text version of the technology stack</summary>
+
+| Category | Technologies |
+|---|---|
+| Cloud infrastructure | AWS · Microsoft Azure · Terraform |
+| Cloud security and vulnerability management | Wiz · Nessus † · Tenable † · Prowler · Palo Alto Networks |
+| Security operations and incident response | Splunk · Amazon GuardDuty † · Amazon Inspector † · Microsoft Sentinel † · Microsoft Defender for Cloud † |
+| AI and agentic security | Amazon Bedrock † · Anthropic Claude † · OpenAI † · Microsoft Foundry † · MCP † · Promptfoo · PyRIT † |
+| Enterprise security workflows | ServiceNow † · Jira † |
+| Engineering and automation | Python · Linux · Bash · PowerShell † · Git · GitHub Actions · Docker · Kubernetes · LangChain † · LangGraph † |
+| Comparative AI tooling | Hugging Face † · Ollama † · Meta Llama and other open-weight models † |
+
+† Planned 2027: added to my program in December 2026; not yet demonstrated. No technology listed here is yet backed by a verified lab project.
+
+</details>
 
 ## Engineering projects
 
@@ -43,18 +60,18 @@ Technologies across my work and my 2027 program. Status for each is shown in the
 
 ### 🔷 Planned — 2027 enterprise build program
 
-Eight connected projects for one fictional enterprise, scheduled by my 2027 program. My existing planned projects (SentinelAI, CloudRiskAI, SecureSphere) carry forward where they fit.
+Eight connected projects for **MedNova Health Technologies**, a fictional healthcare enterprise, scheduled by my 2027 program. All labs use synthetic data only. My existing planned projects (SentinelAI, CloudRiskAI, SecureSphere) carry forward where they fit. Technologies listed are planned coverage, subject to licensing and lab availability.
 
 | # | Enterprise project | Portfolio project | Scope | Planned |
 |---|---|---|---|---|
-| 01 | Cloud sandbox & network lab | — | AWS + Azure foundations, networking, budgets | Jan 2027 |
-| 02 | Secure multi-cloud landing zone | **FortressCloud** (AWS) + Azure landing zone | Identity, SCPs, Entra ID, segmentation, encryption | Feb 2027 |
-| 03 | Multi-cloud SOC | **SentinelAI** · **CloudRiskAI** | Detection & response; posture & exposure management | Mar 2027 |
-| 04 | Secure pipeline & AI prototype | **SecureSphere** | Terraform, CI/CD, containers, supply chain | Apr 2027 |
-| 05 | AI threat assessment | — | OWASP LLM Top 10, MITRE ATLAS, red teaming | May 2027 |
-| 06 | Secure enterprise RAG assistant | — | Amazon Bedrock, Microsoft Foundry, retrieval authorization | Jun 2027 |
-| 07 | Secure agent & MCP platform | — | Agent identity, tool authorization, human approval | Jul 2027 |
-| 08 | Governance & integrated capstone | — | NIST AI RMF, ISO/IEC 42001, EU AI Act | Aug 2027 |
+| 01 | Cloud sandbox & network lab | Multi-Cloud Sandbox | AWS + Azure foundations, networking, budgets · Linux, Python, Git, Terraform | Jan 2027 |
+| 02 | Secure multi-cloud landing zone | **FortressCloud** (AWS) + Azure landing zone | Identity, SCPs, Entra ID, segmentation, encryption · Wiz, Prowler, Terraform, Palo Alto Networks, Nessus, Tenable | Feb 2027 |
+| 03 | Multi-cloud SOC | **SentinelAI** | Detection & response, vulnerability workflows · Splunk, Microsoft Sentinel, Nessus, Tenable, ServiceNow, Jira | Mar 2027 |
+| 04 | Secure pipeline & AI prototype | **SecureSphere** | Terraform, CI/CD, containers, supply chain · Docker, Jira, ServiceNow, Claude and OpenAI APIs | Apr 2027 |
+| 05 | AI threat assessment | **CloudRiskAI** | OWASP LLM Top 10, MITRE ATLAS, red teaming, exposure management · Nessus, Tenable, Wiz, Prowler, Promptfoo, PyRIT, ServiceNow, Jira | May 2027 |
+| 06 | Secure enterprise RAG assistant | Secure Enterprise RAG | Amazon Bedrock, Microsoft Foundry, retrieval authorization · Claude, OpenAI, vector databases, Promptfoo | Jun 2027 |
+| 07 | Secure agent & MCP platform | Secure Agentic AI & MCP | Agent identity, tool authorization, human approval · Claude, OpenAI, MCP, LangGraph, Promptfoo, PyRIT | Jul 2027 |
+| 08 | Governance & integrated capstone | Integrated Capstone | NIST AI RMF, ISO/IEC 42001, EU AI Act · integrated cloud, AI and enterprise security ecosystem | Aug 2027 |
 
 ## How every project is published
 

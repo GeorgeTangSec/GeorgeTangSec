@@ -14,7 +14,7 @@ I'm a Cloud Security Engineer focused on AWS security, identity and access manag
 
 My 2027 professional development focuses on enterprise multi-cloud security across AWS and Microsoft Azure, AI security engineering, DevSecOps and automated security operations.
 
-This portfolio documents my hands-on engineering journey through enterprise-style projects, architecture designs, security assessments, implementation evidence and validated security controls.
+This portfolio tracks my hands-on engineering journey through enterprise-style projects, from architecture and threat modeling to implementation, security testing and documented validation as each project progresses.
 
 ## Capabilities
 
@@ -58,7 +58,7 @@ Eight connected projects for one fictional enterprise, scheduled by my 2027 prog
 
 ## How every project is published
 
-Each repository includes a business problem, an architecture diagram, a threat model, infrastructure as code, security controls, test results, measured outcomes, cost and cleanup notes, and lessons learned. Labs run in isolated accounts with synthetic data. Diagrams are labelled **Deployed** or **Proposed**, and results come only from real evidence.
+Each completed project repository will include a business problem, an architecture diagram, a threat model, infrastructure as code, security controls, test results, measured outcomes, cost and cleanup notes, and lessons learned. Labs will run in isolated accounts with synthetic data. Diagrams will be labelled **Deployed** or **Proposed**, and results will come only from real evidence.
 
 ## Contact
 

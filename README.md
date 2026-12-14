@@ -1,260 +1,67 @@
 <p align="center">
-  <img src="./assets/george-tang-banner.png" width="100%" alt="George Tang - Cloud Security Engineer">
+  <img src="./assets/2027/banner.png" width="100%" alt="George Tang — Cloud Security Engineer | AWS & Azure | AI Security Engineering">
 </p>
 
 <p align="center">
-  <strong>AWS • Terraform • SIEM • Zero Trust • DevSecOps • AI Security • AI-Assisted Security Operations</strong>
+  <a href="https://www.linkedin.com/in/georgetang46/"><img src="./assets/2027/btn-linkedin.svg" height="40" alt="LinkedIn profile"></a>
+  &nbsp;
+  <a href="mailto:george.tang46@gmail.com"><img src="./assets/2027/btn-email.svg" height="40" alt="Email George Tang"></a>
 </p>
 
----
+## About
 
-<img src="https://img.shields.io/badge/ABOUT_ME-0A66C2?style=for-the-badge" alt="About Me">
+I'm a Cloud Security Engineer focused on AWS security, identity and access management, security monitoring, vulnerability management and security automation.
 
-Cloud Security Engineer focused on designing, securing, monitoring, and automating enterprise cloud environments.
+My 2027 professional development focuses on enterprise multi-cloud security across AWS and Microsoft Azure, AI security engineering, DevSecOps and automated security operations.
 
-My hands-on work includes AWS multi-account security architecture, IAM and SSO, infrastructure as code, centralized logging, threat detection, vulnerability management, incident response, DevSecOps, container security, AI security, and AI-assisted security operations.
+This portfolio tracks my hands-on engineering journey through enterprise-style projects, from architecture and threat modeling to implementation, security testing and documented validation as each project progresses.
 
-I use this GitHub portfolio to document real hands-on projects, architecture diagrams, Terraform code, security controls, testing evidence, screenshots, and lessons learned.
+## Capabilities
 
----
+<img src="./assets/2027/capabilities.png" width="100%" alt="Capability tiers: professional focus; verified lab projects (none yet); ongoing projects (FortressCloud, design stage); planned learning for 2027">
 
-<img src="https://img.shields.io/badge/CORE_SKILLS-087F8C?style=for-the-badge" alt="Core Skills">
-
-- AWS Cloud Security
-- AWS Organizations & Multi-Account Architecture
-- IAM, SSO & Zero Trust
-- Terraform & Infrastructure as Code
-- SIEM & Security Monitoring
-- Threat Detection & Incident Response
-- Vulnerability Management
-- DevSecOps
-- Amazon ECS & Amazon EKS
-- Docker & Kubernetes Security
-- Linux & Bash
-- Python Security Automation
-- AI Security
-- AI-Assisted Security Operations
-- NIST, SOC 2, HIPAA, ISO 27001 & PCI DSS
-
----
-
-<img src="https://img.shields.io/badge/FEATURED_PROJECTS-3949AB?style=for-the-badge" alt="Featured Projects">
-
-### 🔐 FortressCloud — Enterprise AWS Security Foundation
-
-Enterprise-scale AWS multi-account security environment designed around:
-
-- AWS Organizations
-- 7 Organizational Units
-- 16 AWS accounts
-- IAM Identity Center / SSO
-- Multi-Factor Authentication
-- Service Control Policies
-- Centralized logging
-- Centralized security monitoring
-- Terraform Infrastructure as Code
-- Enterprise network segmentation
-- Security validation and evidence collection
-
-🔗 [View Cloud Security Engineering Lab](https://github.com/GeorgeTangSec/cloud-security-lab)
-
-**Status:** 🚧 In Progress
-
----
-
-### 🛡️ SentinelAI — AI-Assisted Threat Detection & Incident Response
-
-Enterprise cloud-security operations project focused on:
-
-- Centralized security monitoring
-- SIEM workflows
-- AWS CloudTrail analysis
-- GuardDuty and Security Hub findings
-- Detection engineering
-- Incident investigation
-- Automated response workflows
-- AI-assisted log analysis
-- Security event contextualization
-- Human-approved remediation
-
-**Status:** Planned
-
----
-
-### 📊 CloudRiskAI — Vulnerability & Exposure Management
-
-Cloud risk-management platform designed around:
-
-- Amazon Inspector
-- Security Hub findings
-- IAM Access Analyzer
-- CVSS
-- EPSS
-- CISA KEV
-- Asset criticality
-- Network exposure
-- Identity risk
-- Attack-path analysis
-- Risk-based prioritization
-- AI-assisted remediation guidance
-
-**Status:** Planned
-
----
-
-### ☁️ SecureSphere — AWS Container Security & DevSecOps
-
-Enterprise container-security project covering:
-
-- Docker
-- Amazon ECS
-- Amazon EKS
-- Kubernetes
-- CI/CD security
-- Container image scanning
-- Secrets management
-- Workload identity
-- Kubernetes RBAC
-- Runtime monitoring
-- Network security
-- Software supply-chain security
-
-**Status:** Planned
-
----
-
-<img src="https://img.shields.io/badge/CURRENTLY_BUILDING-1565C0?style=for-the-badge" alt="Currently Building">
-
-### FortressCloud — Enterprise AWS Multi-Account Security Platform
-
-Currently designing and implementing an enterprise-style AWS cloud-security environment containing:
-
-- **7 Organizational Units**
-- **15 Member Accounts**
-- **1 Management Account**
-- **16 Total AWS Accounts**
-
-The environment is being designed to demonstrate:
-
-- Centralized governance
-- Separation of duties
-- Workload isolation
-- Organization-wide security controls
-- Centralized security monitoring
-- Centralized CloudTrail logging
-- Secure identity and SSO
-- Policy-based governance
-- Infrastructure as Code
-- Security validation
-- Evidence-driven documentation
-
-The completed environment will become the foundation for SentinelAI, CloudRiskAI, and SecureSphere.
-
----
-
-<img src="https://img.shields.io/badge/AWS_ORGANIZATION_DESIGN-455A64?style=for-the-badge" alt="AWS Organization Design">
-
-| Organizational Area | Accounts / Purpose |
+| Status | Meaning |
 |---|---|
-| **Organization Root** | Management Account |
-| **Security OU** | Security Tooling, Log Archive, Audit & Compliance |
-| **Infrastructure OU** | Network, Shared Services, Identity Services |
-| **Production OU** | Production Application, Production Data, Production Platform |
-| **Non-Production OU** | Development, Testing, Staging |
-| **Sandbox OU** | Sandbox |
-| **Policy-Staging OU** | SCP Testing |
-| **Suspended OU** | Quarantine |
+| 🔵 **Professional focus** | Areas of my cloud security engineering work |
+| 🟢 **Verified lab project** | Practical lab work published here with architecture, tests and evidence |
+| 🟠 **Ongoing project** | Being designed or built; evidence not yet published |
+| 🔷 **Planned learning** | Scheduled in my 2027 program; not yet demonstrated |
 
----
+## Technology stack
 
-<img src="https://img.shields.io/badge/SECURITY_ARCHITECTURE-00695C?style=for-the-badge" alt="Security Architecture">
+Technologies across my work and my 2027 program. Status for each is shown in the capability tiers above; listing a technology here is not a claim of proficiency.
 
-FortressCloud is being designed around enterprise security principles including:
+<img src="./assets/2027/stack.png" width="100%" alt="Technology stack: AWS, Microsoft Azure, Wiz, Terraform, Splunk, Prowler, Promptfoo, Palo Alto Networks, Python, Linux, Bash, Git, GitHub Actions, Docker, Kubernetes">
 
-- Least privilege
-- Separation of duties
-- Defense in depth
-- Zero Trust
-- Multi-factor authentication
-- Centralized logging
-- Centralized security monitoring
-- Account isolation
-- Workload isolation
-- Secure-by-default configurations
-- Infrastructure as Code
-- Continuous security validation
-- Policy-based governance
-- Human approval for high-impact security actions
+## Engineering projects
 
----
+### 🟠 Ongoing
 
-<img src="https://img.shields.io/badge/TOOLS_%26_TECHNOLOGIES-283593?style=for-the-badge" alt="Tools and Technologies">
+| Project | What it is | Status |
+|---|---|---|
+| **[FortressCloud](https://github.com/GeorgeTangSec/cloud-security-lab)** | AWS multi-account security foundation: Organizations (7 OUs, 16 accounts), SCPs, IAM Identity Center, centralized logging and monitoring | **Design stage.** Target architecture documented; implementation evidence not yet published |
 
-![AWS](https://img.shields.io/badge/AWS-Cloud_Security-232F3E?logo=amazonaws)
-![Terraform](https://img.shields.io/badge/Terraform-Infrastructure_as_Code-844FBA?logo=terraform)
-![Linux](https://img.shields.io/badge/Linux-Security_Engineering-FCC624?logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-DevSecOps-181717?logo=github)
-![Python](https://img.shields.io/badge/Python-Security_Automation-3776AB?logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Container_Security-2496ED?logo=docker&logoColor=white)
-![ECS](https://img.shields.io/badge/Amazon_ECS-Container_Security-FF9900?logo=amazonaws)
-![EKS](https://img.shields.io/badge/Amazon_EKS-Kubernetes_Security-FF9900?logo=amazonaws)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-DevSecOps-326CE5?logo=kubernetes&logoColor=white)
-![SIEM](https://img.shields.io/badge/SIEM-Security_Monitoring-455A64)
-![Zero Trust](https://img.shields.io/badge/Zero_Trust-Identity_%26_Access-5E35B1)
-![AI Security](https://img.shields.io/badge/AI_Security-AI_Assisted_SecOps-512DA8)
+### 🔷 Planned — 2027 enterprise build program
 
----
+Eight connected projects for one fictional enterprise, scheduled by my 2027 program. My existing planned projects (SentinelAI, CloudRiskAI, SecureSphere) carry forward where they fit.
 
-<img src="https://img.shields.io/badge/ARCHITECTURE_%26_EVIDENCE-0277BD?style=for-the-badge" alt="Architecture and Evidence">
+| # | Enterprise project | Portfolio project | Scope | Planned |
+|---|---|---|---|---|
+| 01 | Cloud sandbox & network lab | — | AWS + Azure foundations, networking, budgets | Jan 2027 |
+| 02 | Secure multi-cloud landing zone | **FortressCloud** (AWS) + Azure landing zone | Identity, SCPs, Entra ID, segmentation, encryption | Feb 2027 |
+| 03 | Multi-cloud SOC | **SentinelAI** · **CloudRiskAI** | Detection & response; posture & exposure management | Mar 2027 |
+| 04 | Secure pipeline & AI prototype | **SecureSphere** | Terraform, CI/CD, containers, supply chain | Apr 2027 |
+| 05 | AI threat assessment | — | OWASP LLM Top 10, MITRE ATLAS, red teaming | May 2027 |
+| 06 | Secure enterprise RAG assistant | — | Amazon Bedrock, Microsoft Foundry, retrieval authorization | Jun 2027 |
+| 07 | Secure agent & MCP platform | — | Agent identity, tool authorization, human approval | Jul 2027 |
+| 08 | Governance & integrated capstone | — | NIST AI RMF, ISO/IEC 42001, EU AI Act | Aug 2027 |
 
-Each major project will include implementation evidence rather than only written descriptions.
+## How every project is published
 
-### Architecture Documentation
+Each completed project repository will include a business problem, an architecture diagram, a threat model, infrastructure as code, security controls, test results, measured outcomes, cost and cleanup notes, and lessons learned. Labs will run in isolated accounts with synthetic data. Diagrams will be labelled **Deployed** or **Proposed**, and results will come only from real evidence.
 
-- AWS Organizations architecture
-- OU and account hierarchy
-- Identity and SSO architecture
-- Network architecture
-- Centralized logging architecture
-- Security-monitoring architecture
-- Incident-response flows
-- Container-security architecture
-- AI-security workflows
+## Contact
 
-### Implementation Evidence
+**LinkedIn:** [linkedin.com/in/georgetang46](https://www.linkedin.com/in/georgetang46/) · **Email:** [george.tang46@gmail.com](mailto:george.tang46@gmail.com) · **GitHub:** [github.com/GeorgeTangSec](https://github.com/GeorgeTangSec) · Houston, Texas
 
-- AWS console screenshots
-- Terraform configuration
-- Terraform deployment output
-- CloudTrail evidence
-- Security Hub findings
-- GuardDuty findings
-- AWS Config compliance results
-- IAM Identity Center configuration
-- SCP validation
-- Network configuration
-- Security test results
-- Detection evidence
-- Remediation validation
-
----
-
-<img src="https://img.shields.io/badge/PORTFOLIO_ROADMAP-37474F?style=for-the-badge" alt="Portfolio Roadmap">
-
-```text
-FortressCloud
-     │
-     │ Enterprise AWS Foundation
-     ▼
-SentinelAI
-     │
-     │ Detection & Incident Response
-     ▼
-CloudRiskAI
-     │
-     │ Vulnerability & Exposure Management
-     ▼
-SecureSphere
-     │
-     └── ECS / EKS / Kubernetes / DevSecOps Security
+<sub>Product names and logos are trademarks of their respective owners, used only to identify technologies.</sub>
